@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./table.html">
+</head>
+
+<body>
+    <h1 style="text-align: center;">REGISTRATION DETAILS</h1>
+    <form action="#">
+        <fieldset>
+            <legend>Personal Info</legend>
+            <label for="Fname">Full Name:</label>
+            <input type="text" name="Fname" id="Fname" required> <br> <br>
+            <label for="email">Student Email:</label>
+            <input type="email" name="email" id="email" required> <br> <br>
+            <label for="date">Date of birth:</label>
+            <input type="date" name="date" id="date" required>
+
+            <p>Gender:</p>
+
+            <input type="radio" name="Gender" id="Female" value="female" required>
+            <label for="Female">Female</label>
+
+            <input type="radio" name="Gender" id="Male" value="Male" required>
+            <label for="Male">Male</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact</legend>
+            <label for="phonenumber">Phone Number:</label>
+            <input type="number" name="phonenumber" required> <br> <br>
+            <label for="address1"> Address Line 1</label>
+            <input type="text" name="address1" id="address1" required>
+            <label for="address2"> Address Line 2</label>
+            <input type="text" name="address2" id="address2" required> <br> <br>
+            <label for="city">City:</label>
+            <select name="city" id="city">
+                <option value="select">Select</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Madurai">Madurai</option>
+                <option value="Trichy">Trichy</option>
+                <option value="Vellore">Vellore</option>
+                <option value="Villupuram">Villupuram</option>
+            </select> <br> <br>
+            <label for="state">State/Province:</label>
+            <input type="text" name="state" id="state" required> <br> <br>
+            <label for="postal">Postal/Zip Code:</label>
+            <input type="number" name="postal" id="postal" required> <br> <br>
+
+        </fieldset>
+        <fieldset>
+            <legend>Course Selection</legend>
+            <label for="course">Please select the course you wish to enrol for</label> <br> <br>
+            <input type="checkbox" name="courses" id="course1">
+            <label for="course1">Introduction to Computing</label> <br> <br>
+
+            <input type="checkbox" name="courses" id="course2">
+            <label for="course2">English 101</label> <br> <br>
+
+            <input type="checkbox" name="courses" id="course3">
+            <label for="course3"> English 102 </label> <br> <br>
+
+            <input type="checkbox" name="courses" id="course4">
+            <label for="course4">History 101</label> <br> <br>
+
+            <input type="checkbox" name="courses" id="course5">
+            <label for="course5">History 102</label> <br> <br>
+
+            <input type="checkbox" name="courses" id="course6">
+            <label for="course6"> Engineering Maths 1</label> <br> <br>
+
+            <input type="checkbox" name="courses" id="course7">
+            <label for="course7">Engineering Maths 2</label>
+
+        </fieldset>
+
+        <label for="comments">Additional comments:</label> <br>
+        <textarea name="msg" id="msg" cols="40" rows="3"></textarea> <br> <br>
+        <button type="submit"><a style="text-decoration: none;" href="table.html">submit</a></button>
+
+    </form>
+
+</body>
+
+</html>
